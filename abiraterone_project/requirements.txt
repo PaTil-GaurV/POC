@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+langchain
+google-generativeai
+python-docx
+reportlab
+beautifulsoup4
+biopython
+requests
+python-dotenv
+pydantic
